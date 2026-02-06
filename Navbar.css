@@ -1,0 +1,212 @@
+/* ================= TOP BANNER ================= */
+.top-banner {
+  background: linear-gradient(90deg, #ff5f6d, #ff9966);
+  color: #000;
+  text-align: center;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #000;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Increased height & padding */
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 28px; /* ⬅️ increased */
+}
+
+/* ================= LOGO ================= */
+.logo {
+  font-size: 28px;      /* ⬅️ bigger */
+  font-weight: 900;
+  color: white;
+  letter-spacing: 3px; /* ⬅️ more premium */
+  text-decoration: none;
+}
+
+/* ================= NAV LINKS ================= */
+.nav-links {
+  display: flex;
+  gap: 40px; /* ⬅️ more spacing */
+}
+
+.nav-link {
+  color: #ccc;
+  font-size: 15px; /* ⬅️ slightly bigger */
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: -8px; /* ⬅️ more breathing space */
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #ff5f6d;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ================= RIGHT SECTION ================= */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 26px; /* ⬅️ more spacing */
+}
+
+/* ================= SEARCH ================= */
+.search-form input {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 24px;
+  padding: 12px 18px;  /* ⬅️ bigger */
+  color: white;
+  font-size: 14px;
+  outline: none;
+  width: 220px;        /* ⬅️ wider */
+}
+
+/* ================= ICONS ================= */
+.nav-icon {
+  position: relative;
+  cursor: pointer;
+}
+
+/* Profile icon */
+.icon-circle {
+  width: 40px;        /* ⬅️ bigger */
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #777;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ddd;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.profile-btn:hover .icon-circle {
+  border-color: #ff5f6d;
+  color: #ff5f6d;
+  transform: scale(1.12);
+}
+
+/* Profile dropdown */
+.profile-dropdown {
+  position: absolute;
+  top: 52px; /* ⬅️ adjusted for bigger icon */
+  right: 0;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  min-width: 170px;
+  overflow: hidden;
+}
+
+.dropdown-item {
+  padding: 14px 18px;
+  color: #ccc;
+  font-size: 14px;
+}
+
+.dropdown-item:hover {
+  background: #ff5f6d;
+  color: black;
+}
+
+/* ================= CART ================= */
+.icon-bag {
+  font-size: 26px; /* ⬅️ bigger */
+  color: #ddd;
+  transition: all 0.3s ease;
+}
+
+.cart-btn:hover .icon-bag {
+  color: #ff5f6d;
+  transform: scale(1.18);
+}
+
+/* Cart badge */
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #ff5f6d;
+  color: black;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 7px;
+  border-radius: 50%;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .nav-links {
+    display: none;
+  }
+
+  .search-form input {
+    width: 160px;
+  }
+}
+
+/* ===== FIXED PROFILE DROPDOWN ===== */
+
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 10px;
+  min-width: 170px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: all 0.25s ease;
+  z-index: 999;
+}
+
+.profile-wrapper:hover .profile-dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-item {
+  padding: 14px 18px;
+  color: #ccc;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.dropdown-item:hover {
+  background: #ff5f6d;
+  color: black;
+}

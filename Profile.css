@@ -1,0 +1,228 @@
+.profile-page {
+  min-height: 100vh;
+  padding: 60px 0;
+  background: #0a0a0a;
+}
+
+/* ================= LOGIN SECTION ================= */
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.login-card {
+  background: #0f0f0f;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 50px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+.login-card h1 {
+  font-size: 36px;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  color: #888;
+  margin-bottom: 40px;
+  font-size: 15px;
+}
+
+/* FORM */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  text-align: left;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #aaa;
+}
+
+/* INPUTS FIXED */
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  background: #0b0b0b;
+  border: 1px solid #333;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: #666;
+}
+
+.form-group input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.25);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  margin-top: 15px;
+  padding: 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.4);
+}
+
+/* SIGNUP LINK */
+.signup-link {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+}
+
+.signup-link a {
+  color: #667eea;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* ================= PROFILE ================= */
+.profile-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.profile-header {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+}
+
+.profile-info h1 {
+  color: white;
+}
+
+.profile-info p {
+  color: #aaa;
+}
+
+.logout-btn {
+  background: linear-gradient(135deg, #fa709a, #fee140);
+  color: black;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Sections */
+.profile-sections {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+.section-card {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 20px;
+  padding: 30px;
+}
+
+.section-card h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Details */
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid #222;
+}
+
+.detail-label {
+  color: #888;
+}
+
+.detail-value {
+  color: white;
+}
+
+/* Orders */
+.order-card {
+  border: 1px solid #222;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.order-id {
+  color: white;
+}
+
+.order-details {
+  color: #888;
+}
+
+.order-total {
+  font-weight: bold;
+  color: #667eea;
+}
+
+.view-order-btn {
+  width: 100%;
+  background: #1a1a1a;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}

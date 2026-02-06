@@ -1,0 +1,139 @@
+.products-page {
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+/* Page title */
+.page-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: white;
+}
+
+/* ================= FILTER BAR ================= */
+.filters-section {
+  background: #111;
+  border: 1px solid #222;
+  border-radius: 18px;
+  padding: 28px 32px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  align-items: center;
+}
+
+/* Filter group */
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.filter-group label {
+  font-weight: 700;
+  color: #aaa;
+}
+
+/* Category buttons */
+.category-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: #1a1a1a;
+  color: #ccc;
+  font-weight: 600;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  background: #222;
+  color: white;
+}
+
+.category-btn.active {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+}
+
+/* Sort dropdown */
+.sort-select {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+  font-weight: 600;
+  outline: none;
+}
+
+.sort-select option {
+  background: #111;
+}
+
+/* Products count */
+.products-count {
+  color: #888;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Empty state */
+.no-products {
+  text-align: center;
+  padding: 80px 20px;
+  background: #111;
+  border-radius: 18px;
+  border: 1px solid #222;
+}
+
+.no-products-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.no-products h2 {
+  color: white;
+}
+
+.no-products p {
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-buttons {
+    justify-content: center;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
